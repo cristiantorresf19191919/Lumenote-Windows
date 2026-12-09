@@ -6,6 +6,7 @@ fn main() -> eframe::Result {
         "Lumenote",
         eframe::NativeOptions {
             viewport: eframe::egui::ViewportBuilder::default()
+                .with_icon(crate::design::icon())
                 .with_inner_size([1160., 800.])
                 .with_min_inner_size([850., 620.]),
             ..Default::default()
