@@ -764,6 +764,8 @@ impl eframe::App for Notebook {
                     .inner_margin(28),
             )
             .show(ctx, |ui| {
+                crate::design::atmosphere(ui, ACCENT);
+                crate::design::reveal(ui, (self.current.clone(), self.settings.mode.clone()));
                 if let Some(error) = self.error.clone() {
                     ui.label(RichText::new(error).color(Color32::from_rgb(220, 148, 110)));
                     if ui.button("Dismiss").clicked() {
