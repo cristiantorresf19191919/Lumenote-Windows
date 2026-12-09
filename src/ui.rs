@@ -632,6 +632,7 @@ impl eframe::App for Notebook {
                     });
                 });
                 ui.horizontal_wrapped(|ui| {
+                    ui.spacing_mut().slider_width = 160.;
                     for action in [
                         "Bold",
                         "Italic",
